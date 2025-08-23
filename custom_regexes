@@ -1,0 +1,387 @@
+  "customRegexes": [
+    {
+      "label": "全角スペースを半角スペースに置換",
+      "find": "\\u3000",
+      "replace": " ",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "][",
+      "find": "\\]\\[",
+      "replace": "], [",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "行頭のスペース削除(半角)",
+      "find": "^ \\s*$",
+      "replace": "",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "行頭のスペース削除(全角)",
+      "find": "^　\\s*$",
+      "replace": "",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "A",
+      "find": "Ａ",
+      "replace": "A",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "B",
+      "find": "Ｂ",
+      "replace": "B",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "C",
+      "find": "Ｃ",
+      "replace": "C",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "D",
+      "find": "Ｄ",
+      "replace": "D",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "E",
+      "find": "Ｅ",
+      "replace": "E",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "F",
+      "find": "Ｆ",
+      "replace": "F",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "G",
+      "find": "Ｇ",
+      "replace": "G",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "H",
+      "find": "Ｈ",
+      "replace": "H",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "I",
+      "find": "Ｉ",
+      "replace": "I",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "J",
+      "find": "Ｊ",
+      "replace": "J",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "K",
+      "find": "Ｋ",
+      "replace": "K",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "L",
+      "find": "Ｌ",
+      "replace": "L",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "M",
+      "find": "Ｍ",
+      "replace": "M",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "N",
+      "find": "Ｎ",
+      "replace": "N",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "O",
+      "find": "Ｏ",
+      "replace": "O",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "P",
+      "find": "Ｐ",
+      "replace": "P",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "Q",
+      "find": "Ｑ",
+      "replace": "Q",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "R",
+      "find": "Ｒ",
+      "replace": "R",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "S",
+      "find": "Ｓ",
+      "replace": "S",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "T",
+      "find": "Ｔ",
+      "replace": "T",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "U",
+      "find": "Ｕ",
+      "replace": "U",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "V",
+      "find": "Ｖ",
+      "replace": "V",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "W",
+      "find": "Ｗ",
+      "replace": "W",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "X",
+      "find": "Ｘ",
+      "replace": "X",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "Y",
+      "find": "Ｙ",
+      "replace": "Y",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "a",
+      "find": "ａ",
+      "replace": "a",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "b",
+      "find": "ｂ",
+      "replace": "b",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "c",
+      "find": "ｃ",
+      "replace": "c",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "d",
+      "find": "ｄ",
+      "replace": "d",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "e",
+      "find": "ｅ",
+      "replace": "e",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "f",
+      "find": "ｆ",
+      "replace": "f",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "g",
+      "find": "ｇ",
+      "replace": "g",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "h",
+      "find": "ｈ",
+      "replace": "h",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "i",
+      "find": "ｉ",
+      "replace": "i",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "j",
+      "find": "ｊ",
+      "replace": "j",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "k",
+      "find": "ｋ",
+      "replace": "k",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "l",
+      "find": "ｌ",
+      "replace": "l",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "m",
+      "find": "ｍ",
+      "replace": "m",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "n",
+      "find": "ｎ",
+      "replace": "n",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "o",
+      "find": "ｏ",
+      "replace": "o",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "p",
+      "find": "ｐ",
+      "replace": "p",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "q",
+      "find": "ｑ",
+      "replace": "q",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "r",
+      "find": "ｒ",
+      "replace": "r",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "s",
+      "find": "ｓ",
+      "replace": "s",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "t",
+      "find": "ｔ",
+      "replace": "t",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "u",
+      "find": "ｕ",
+      "replace": "u",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "v",
+      "find": "ｖ",
+      "replace": "v",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "w",
+      "find": "ｗ",
+      "replace": "w",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "x",
+      "find": "ｘ",
+      "replace": "x",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": "y",
+      "find": "ｙ",
+      "replace": "y",
+      "flags": "gm",
+      "enabled": true
+    },
+    {
+      "label": ")[",
+      "find": "\\)\\[",
+      "replace": "),[",
+      "flags": "gm",
+      "enabled": true
+    }
+  ],
